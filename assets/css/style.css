@@ -105,7 +105,6 @@ nav a:hover,
 nav a.active { color: var(--bright); }
 nav a:hover::after,
 nav a.active::after { width: 100%; }
-
 /* ─── PAGE WRAPPER ───────────────────────────────────────── */
 .page {
   max-width: 1200px;
