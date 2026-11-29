@@ -354,9 +354,8 @@ nav a.active::after { width: 100%; }
 /* ─── PHOTO GRID ─────────────────────────────────────────── */
 .photo-grid {
   columns: 3;
-  column-gap: 1px;
-  background: var(--border);
-  border: 1px solid var(--border);
+  column-gap: 12px;
+  background: var(--bg);
 }
 @media (max-width: 768px) { .photo-grid { columns: 2; } }
 @media (max-width: 480px) { .photo-grid { columns: 1; } }
@@ -366,6 +365,7 @@ nav a.active::after { width: 100%; }
   overflow: hidden;
   position: relative;
   cursor: pointer;
+  margin-bottom: 12px;
 }
 .photo-item img {
   width: 100%;
